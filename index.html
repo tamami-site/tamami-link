@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>たまみ | 安心ライフ設計リンク集</title>
+  <meta name="description" content="終活と中高年のおひとりさま安心ライフ設計をサポートする、たまみのリンク集です。">
+  <style>
+    :root {
+      --ink: #211722;
+      --muted: #665b68;
+      --paper: rgba(255, 255, 255, 0.72);
+      --paper-strong: rgba(255, 255, 255, 0.9);
+      --line: rgba(84, 54, 93, 0.14);
+      --accent: #b66db7;
+      --accent-dark: #854386;
+      --shadow: 0 18px 45px rgba(69, 43, 83, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 16% 10%, rgba(255, 255, 255, 0.72) 0 7%, transparent 19%),
+        radial-gradient(circle at 88% 26%, rgba(255, 255, 255, 0.5) 0 5%, transparent 15%),
+        linear-gradient(145deg, #ffd5e7 0%, #f8b9d6 42%, #ffe6f1 100%);
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: auto;
+      z-index: -1;
+      filter: blur(1px);
+      opacity: 0.55;
+      pointer-events: none;
+    }
+
+    body::before {
+      width: 260px;
+      height: 260px;
+      left: -90px;
+      bottom: 8%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.95), transparent 64%);
+    }
+
+    body::after {
+      width: 300px;
+      height: 300px;
+      right: -115px;
+      top: 12%;
+      background: radial-gradient(circle, rgba(185, 117, 190, 0.2), transparent 67%);
+    }
+
+    .page {
+      width: min(100%, 720px);
+      margin: 0 auto;
+      padding: 32px 18px 52px;
+    }
+
+    .share {
+      position: fixed;
+      top: 18px;
+      right: max(16px, calc((100vw - 720px) / 2 + 20px));
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      border-radius: 50%;
+      color: var(--accent-dark);
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: 0 10px 24px rgba(86, 58, 91, 0.12);
+      backdrop-filter: blur(12px);
+      text-decoration: none;
+    }
+
+    .share svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 8px 0 20px;
+    }
+
+    .title-banner {
+      position: relative;
+      min-height: 230px;
+      display: block;
+      margin: 0 0 22px;
+      padding: 28px 28px 0;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.78);
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 21% 21%, rgba(255, 255, 255, 0.82), transparent 35%),
+        linear-gradient(135deg, rgba(255, 255, 255, 0.86), rgba(255, 228, 241, 0.66));
+      box-shadow: var(--shadow);
+      text-align: left;
+    }
+
+    .title-banner::before {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      left: -78px;
+      top: -86px;
+      border-radius: 50%;
+      background: rgba(255, 183, 214, 0.55);
+    }
+
+    .banner-copy {
+      position: relative;
+      z-index: 2;
+      width: min(68%, 430px);
+      padding-bottom: 24px;
+      padding-top: 16px;
+    }
+
+    .banner-kicker {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      color: #9a4074;
+      background: rgba(255, 255, 255, 0.72);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .banner-portrait {
+      position: absolute;
+      right: -30px;
+      bottom: 0;
+      z-index: 1;
+      width: min(58%, 400px);
+      display: block;
+      filter: drop-shadow(0 18px 26px rgba(126, 75, 104, 0.18));
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(24px, 5.2vw, 34px);
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    h1 .name {
+      display: block;
+      font-size: 1.08em;
+    }
+
+    h1 .title {
+      display: block;
+      margin-top: 2px;
+      font-size: 0.86em;
+      white-space: nowrap;
+    }
+
+    .lead {
+      max-width: 560px;
+      margin: 12px 0 0;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.8;
+    }
+
+    .credentials {
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.7;
+    }
+
+    .links {
+      display: grid;
+      gap: 15px;
+      margin-top: 18px;
+    }
+
+    .link-card {
+      position: relative;
+      display: block;
+      align-items: center;
+      min-height: 112px;
+      padding: 22px 58px 22px 24px;
+      overflow: hidden;
+      color: inherit;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.74);
+      border-radius: 22px;
+      background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.86), rgba(255, 239, 247, 0.68)),
+        radial-gradient(circle at 92% 10%, rgba(244, 142, 190, 0.32), transparent 34%);
+      box-shadow: 0 18px 38px rgba(70, 42, 84, 0.18), 0 4px 12px rgba(155, 84, 121, 0.12);
+      backdrop-filter: blur(14px);
+      transition: transform 170ms ease, box-shadow 170ms ease, border-color 170ms ease;
+    }
+
+    .link-card::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 0 auto;
+      width: 36%;
+      background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 210, 232, 0.34)),
+        url("./tamami-profile-transparent.png?v=20260623-1738") right 40% bottom -22px / 210px auto no-repeat;
+      opacity: 0.34;
+      pointer-events: none;
+    }
+
+    .link-card:hover,
+    .link-card:focus-visible {
+      transform: translateY(-3px);
+      border-color: rgba(182, 109, 183, 0.4);
+      box-shadow: 0 22px 46px rgba(70, 42, 84, 0.24), 0 7px 16px rgba(155, 84, 121, 0.16);
+      outline: none;
+    }
+
+    .link-kicker {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 9px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      color: #9a4074;
+      background: rgba(255, 214, 233, 0.72);
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .line-mark {
+      display: inline-grid;
+      place-items: center;
+      min-width: 34px;
+      height: 18px;
+      padding: 0 7px;
+      border-radius: 999px;
+      color: #fff;
+      background: #06c755;
+      font-size: 10px;
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    .note-mark,
+    .notion-mark {
+      display: inline-grid;
+      place-items: center;
+      min-width: 34px;
+      height: 18px;
+      padding: 0 7px;
+      border-radius: 999px;
+      color: #fff;
+      background: #111;
+      font-size: 10px;
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    .notion-mark {
+      color: #111;
+      background: #fff;
+      border: 1px solid rgba(33, 23, 34, 0.22);
+    }
+
+    .link-card h2 {
+      position: relative;
+      z-index: 1;
+      margin: 0 0 6px;
+      font-size: clamp(17px, 4.4vw, 21px);
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    .link-card p {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      color: #3d3340;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.55;
+    }
+
+    .arrow {
+      position: absolute;
+      z-index: 1;
+      right: 22px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--accent-dark);
+      opacity: 0.72;
+    }
+
+    .message {
+      margin: 24px 4px 0;
+      padding: 19px;
+      border-radius: 20px;
+      color: #4d4250;
+      background: rgba(255, 255, 255, 0.54);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      font-size: 14px;
+      line-height: 1.85;
+      box-shadow: 0 14px 28px rgba(70, 42, 84, 0.08);
+    }
+
+    footer {
+      margin-top: 26px;
+      color: rgba(33, 23, 34, 0.62);
+      text-align: center;
+      font-size: 12px;
+    }
+
+    @media (max-width: 520px) {
+      .page {
+        padding-inline: 14px;
+      }
+
+      .share {
+        top: 12px;
+        right: 12px;
+      }
+
+      .hero {
+        padding-top: 16px;
+      }
+
+      .title-banner {
+        min-height: 315px;
+        padding: 22px 20px 0;
+        text-align: center;
+      }
+
+      .banner-copy {
+        width: 100%;
+        padding-bottom: 0;
+      }
+
+      .banner-portrait {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        width: min(102%, 320px);
+        margin: -6px -8px 0 auto;
+      }
+
+      h1 .title {
+        white-space: normal;
+      }
+
+      .lead {
+        margin-inline: auto;
+      }
+
+      .link-card {
+        min-height: 108px;
+        padding: 18px 46px 18px 18px;
+        border-radius: 18px;
+      }
+
+      .arrow {
+        right: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="share" href="#" aria-label="このページを共有">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"></path>
+      <path d="M16 6l-4-4-4 4"></path>
+      <path d="M12 2v14"></path>
+    </svg>
+  </a>
+
+  <main class="page">
+    <section class="hero" aria-label="プロフィール">
+      <div class="title-banner">
+        <div class="banner-copy">
+          <span class="banner-kicker">中高年のおひとりさま安心ライフと終活の相談室</span>
+          <h1><span class="name">たまみ</span><span class="title">死後トラブル回避カウンセラー</span></h1>
+          <p class="lead">中高年のおひとりさま安心ライフ設計と死後トラブル回避のため、心と実務のサポートをしています</p>
+        </div>
+        <img class="banner-portrait" src="./tamami-profile-transparent.png?v=20260623-1738" alt="たまみのプロフィールイラスト">
+      </div>
+
+      <p class="credentials">終活ケアライフプランナー｜グリーフケアアドバイザー<br>家庭問題カウンセラー20年｜相談3000件超</p>
+    </section>
+
+    <section class="links" aria-label="リンク集">
+      <a class="link-card" href="https://line.me/ti/g2/tXuwpvEmKAkiw0p7Q4ULC5j-8ydR2jmWngUn2g?utm_source=invitation&utm_medium=link_copy&utm_campaign=default">
+        <span class="link-kicker"><span class="line-mark">LINE</span> OPEN CHAT</span>
+        <h2>安心ライフ設計研究所 オープンチャット</h2>
+        <p>中高年のひとり暮らしの方が安心して暮らせる設計をアドバイス</p>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="link-card" href="https://line.me/ti/g2/jcpnT1A_7j6go4Ldpm-pSn2_hUEfHsMfccwlgw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default">
+        <span class="link-kicker"><span class="line-mark">LINE</span> OPEN CHAT</span>
+        <h2>死後トラブル回避研究所 オープンチャット</h2>
+        <p>相続・お墓などの死後トラブル回避をアドバイス</p>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="link-card" href="https://note.com/tamami_shukatsu/n/nb0b0a60d0f1b">
+        <span class="link-kicker"><span class="note-mark">note</span> PROFILE</span>
+        <h2>自己紹介</h2>
+        <p>活動への思い、これまでの相談実績、できること</p>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="link-card" href="https://app.notion.com/p/369c015bcf7680c182abe8733b5b3353">
+        <span class="link-kicker"><span class="notion-mark">N</span> CONSULTATION</span>
+        <h2>個別相談のご案内</h2>
+        <p>お電話での個別相談をお受けしております</p>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="link-card" href="https://app.notion.com/p/388c015bcf7680359c55c5e6aab2d263">
+        <span class="link-kicker">CONTACT</span>
+        <h2>お問い合わせはこちら</h2>
+        <p>ご不明点はこちらからお問い合わせください</p>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <aside class="message">
+      終活は愛ある備え。ひとりで抱え込まずに、今できる準備から一緒に整えていきましょう。
+    </aside>
+
+    <footer>© Tamami Life Planning</footer>
+  </main>
+</body>
+</html>
